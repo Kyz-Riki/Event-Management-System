@@ -409,7 +409,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👥 Authors
 
-- **Your Name** - _Initial work_ - [YourGitHub](https://github.com/Kyz-Riki)
+- **Riki Ripaldi** - _Initial work_ - [Kyz-Riki](https://github.com/Kyz-Riki)
 
 ## 🙏 Acknowledgments
 
